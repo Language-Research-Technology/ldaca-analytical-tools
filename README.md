@@ -16,7 +16,7 @@ This repository includes a workflow and script that:
 
 The script currently uses these fixed paths:
 
-- Downloaded spreadsheet: data/ro-crate-metadata-tools.xlsx
+- Downloaded spreadsheet: data/ro-crate-metadata-website-aggregations.xlsx
 - RO-Crate directory: ro-crate
 - Spreadsheet used by rocxl: ro-crate/ro-crate-metadata.xlsx
 
